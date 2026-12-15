@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36357741/README.md)
+[README.md](https://github.com/user-attachments/files/36357837/README.md)
 # Sonic Spinball — Widescreen PC Port (Master System & Game Gear)
 
 A native Windows/Linux port of the 8-bit **Sonic Spinball** (Sega Master System and Game Gear, 1994) that plays in **16:9 widescreen**. It has its own small Z80 / VDP / SN76489 engine that knows how the game is built. On Game Gear it rebuilds the missing side areas from the game's real level data. On Master System it frames the full 256-pixel picture as a moving 16:9 view.
@@ -88,6 +88,8 @@ make
 ./ggfrontend spinball.sms
 ```
 
+ROM files (`*.sms`, `*.gg`) are listed in `.gitignore` so they can't be committed by accident.
+
 **Windows (MSYS2 MinGW64 shell):**
 ```sh
 pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-SDL2 make
@@ -121,6 +123,10 @@ Other revisions run without the camera patch.
 | Sprite-collision check | `D3E9` | `D3D1` |
 
 Map select works by swapping the level index in the loader at `11CFh` (SMS map indices 6, 9, 12, 15, 18, 19, 21, 24). Pause is sent as an NMI, as on real hardware.
+
+## Licence
+
+The source code is released under the **MIT License** (see [`LICENSE`](LICENSE)). Windows releases ship with SDL2, which is under the zlib licence.
 
 ## Legal
 
