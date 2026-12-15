@@ -1,0 +1,10 @@
+ggfrontend
+ggfrontend.exe
+*.o
+# Game data is never committed
+*.sms
+*.gg
+*.bin
+# Optional user files
+gamecontrollerdb.txt
+ggdump_*

@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36357837/README.md)
 # Sonic Spinball — Widescreen PC Port (Master System & Game Gear)
 
 A native Windows/Linux port of the 8-bit **Sonic Spinball** (Sega Master System and Game Gear, 1994) that plays in **16:9 widescreen**. It has its own small Z80 / VDP / SN76489 engine that knows how the game is built. On Game Gear it rebuilds the missing side areas from the game's real level data. On Master System it frames the full 256-pixel picture as a moving 16:9 view.
